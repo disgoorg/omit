@@ -1,5 +1,4 @@
 [![Go Reference](https://pkg.go.dev/badge/github.com/disgoorg/omit.svg)](https://pkg.go.dev/github.com/disgoorg/omit)
-[![Go Report](https://goreportcard.com/badge/github.com/disgoorg/omit)](https://goreportcard.com/report/github.com/disgoorg/omit)
 [![Go Version](https://img.shields.io/github/go-mod/go-version/disgoorg/omit)](https://golang.org/doc/devel/release.html)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://github.com/disgoorg/omit/blob/master/LICENSE)
 [![omit Version](https://img.shields.io/github/v/tag/disgoorg/omit?label=release)](https://github.com/disgoorg/omit/releases/latest)
