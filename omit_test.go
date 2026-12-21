@@ -96,9 +96,17 @@ func TestOptional_UnmarshalJSON(t *testing.T) {
 			if d.expected.ID != u.ID {
 				t.Errorf("expected: %s, got: %s", d.expected.ID, u.ID)
 			}
-			if d.expected.Name != u.Name {
+			if !equalPtr(d.expected.Name, u.Name) {
 				t.Errorf("expected: %s, got: %s", d.expected.Name, u.Name)
 			}
 		})
 	}
+}
+
+// equalPtr reports whether a and b are both omitted, or both present with equal pointed-to values.
+func equalPtr[T comparable](a, b Omit[*T]) bool {
+	if a.OK != b.OK || (a.Value == nil) != (b.Value == nil) {
+		return false
+	}
+	return a.Value == nil || *a.Value == *b.Value
 }
